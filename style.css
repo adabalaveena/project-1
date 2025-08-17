@@ -1,0 +1,93 @@
+.container{
+    width: 100;
+    min-height: 100vh;
+    background: linear-gradient(135deg,#153677,#4e085f);
+    padding: 10px;
+}
+.todo-app{
+    width: 100%;
+    max-width:540px;
+    background:#fff;
+    margin:100px auto 20px;
+    padding:40px 30px 70px;
+    border-radius: 10px;
+}
+.todo-app h2{
+    color:#002765;
+    display:flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.todo-app h2 img{
+    width:30px;
+    margin-left:10px;
+}
+.row{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+input{
+    flex:1;
+    border:none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-weight: 14px;
+}
+button{
+    border:none;
+    outline: none;
+    background:#ff5945;
+    padding: 16px 50px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+ul li{
+    list-style: none;
+    font-size:17px;
+    padding: 12px 8px 12px 50px;
+    user-select:none;
+    cursor:pointer;
+    position: relative;
+}
+ul li::before{
+    content:'';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url("data:image/png;base64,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");
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left:8px;
+}
+ul li.checked{
+    color:#555;
+    text-decoration: line-through;
+}
+ul li.checked::before{
+     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJoK2FJOicfGVgarFT6nN77VAP3TMU-HihPA&s")
+}
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+}
+ul li span:hover{
+    background: #edeef0;
+}
